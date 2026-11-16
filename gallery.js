@@ -73,10 +73,14 @@
 
     const preview = document.createElement("span"); preview.className = "apreview";
     const preferredPreviewFiles = ["photo-069.webp", "photo-036.webp", "photo-136.webp", "photo-162.webp"];
-    const isFirst = (it) => /^first/i.test((it.src || "").split("/").pop());
+    const fileOf = (it) => (it.src || "").split("/").pop();
+    const isFirst = (it) => /^first/i.test(fileOf(it));
+    const isPreview = (it) => /^preview/i.test(fileOf(it));
+    const chosen = list.filter(isPreview).slice(0, 4);   // files named preview-1, preview-2... win
     const preferred = preferredPreviewFiles.map((file) => list.find((it) => it.thumb.endsWith("/" + file))).filter(Boolean);
     const four = preferred.length === 4 ? preferred : list.slice(0, 4);
-    const previews = [...list.filter(isFirst).slice(0, 1), ...four.filter((it) => !isFirst(it))].slice(0, 4);
+    const previews = chosen.length === 4 ? chosen
+      : [...list.filter(isFirst).slice(0, 1), ...four.filter((it) => !isFirst(it))].slice(0, 4);
     previews.forEach((it, i) => {
       const img = new Image();
       img.className = "apreview-img preview-" + (i + 1);
