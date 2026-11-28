@@ -4018,5 +4018,45 @@
     "src": "14th NOV/WhatsApp Image 2026-11-16 at 17.03.31.jpeg",
     "size": 677572,
     "album": "14th NOV"
+  },
+  {
+    "full": "gallery/full/photo-983.webp",
+    "thumb": "gallery/thumbs/photo-983.webp",
+    "w": 375,
+    "h": 500,
+    "title": "Photo 983",
+    "src": "14th NOV/preview-1.jpeg",
+    "size": 585387,
+    "album": "14th NOV"
+  },
+  {
+    "full": "gallery/full/photo-984.webp",
+    "thumb": "gallery/thumbs/photo-984.webp",
+    "w": 500,
+    "h": 375,
+    "title": "Photo 984",
+    "src": "14th NOV/preview-2.jpeg",
+    "size": 649404,
+    "album": "14th NOV"
+  },
+  {
+    "full": "gallery/full/photo-985.webp",
+    "thumb": "gallery/thumbs/photo-985.webp",
+    "w": 375,
+    "h": 500,
+    "title": "Photo 985",
+    "src": "14th NOV/preview-3.jpeg",
+    "size": 642768,
+    "album": "14th NOV"
+  },
+  {
+    "full": "gallery/full/photo-986.webp",
+    "thumb": "gallery/thumbs/photo-986.webp",
+    "w": 375,
+    "h": 500,
+    "title": "Photo 986",
+    "src": "14th NOV/preview-4.jpeg",
+    "size": 503838,
+    "album": "14th NOV"
   }
 ]
