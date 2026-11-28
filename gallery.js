@@ -44,7 +44,7 @@
 
   let items;
   try {
-    const r = await fetch("gallery/images.json");
+    const r = await fetch("gallery/images.json?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     items = await r.json();
   } catch (e) {
